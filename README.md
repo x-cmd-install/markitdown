@@ -36,30 +36,22 @@ Total: **20,315** lines of code across **104** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 198,908 · **Forks**: 15,122 · **Open issues**: 710 · **Contributors**: 4,436
+- **Stars**: 199,068 · **Forks**: 15,129 · **Open issues**: 711 · **Contributors**: 4,436
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 295 · **Open PRs**: 519 · **Closed issues**: 384 · **Open issues**: 326 · **Commits**: 429
+- **Releases**: 24 · **Merged PRs**: 295 · **Open PRs**: 520 · **Closed issues**: 384 · **Open issues**: 327 · **Commits**: 429
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 3 | 82 | 22 | 15 | 3 |
-| last60d | 2026-09-30 | 1 | 15 | 211 | 49 | 35 | 9 |
-| 90d | 2026-08-31 | 4 | 55 | 284 | 75 | 56 | 59 |
-| last180d | 2026-06-02 | 5 | 94 | 358 | 147 | 85 | 118 |
-| 360d | 2025-12-04 | 8 | 124 | 471 | 222 | 131 | 131 |
-| last720d | 2024-12-09 | 24 | 285 | 514 | 384 | 326 | 409 |
-
-## Distribution status
-
-Reported by **3** distros on [repology.org](https://repology.org/project/markitdown). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.1.8` | ⚠️ outdated |
+| 30d | 2026-10-31 | 0 | 3 | 83 | 19 | 16 | 3 |
+| last60d | 2026-10-01 | 1 | 15 | 206 | 49 | 33 | 9 |
+| 90d | 2026-09-01 | 4 | 54 | 285 | 75 | 57 | 59 |
+| last180d | 2026-06-03 | 5 | 92 | 358 | 146 | 86 | 118 |
+| 360d | 2025-12-05 | 8 | 124 | 471 | 222 | 132 | 131 |
+| last720d | 2024-12-10 | 24 | 285 | 515 | 384 | 327 | 409 |
 
 ## Improve this data
 
@@ -70,4 +62,4 @@ Install metadata for markitdown lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:20:45Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:40:53Z._
