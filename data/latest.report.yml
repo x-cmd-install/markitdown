@@ -2,102 +2,102 @@ about:
   description: "Python tool for converting files and office documents to Markdown."
   license: MIT
   homepage: 
-  head: ed17895
+  head: 9464516
   archived: false
   latestVersion: "v0.1.9"
   latestRelease: "v0.1.9"
   latestPrerelease: "v0.1.8b2"
-  collectedAt: 2026-12-01T17:17:56Z
+  collectedAt: 2026-12-02T22:21:50Z
 timeline:
   created: 2024-11-13
-  lastCommit: 2026-11-07
+  lastCommit: 2026-12-02
   lastVersion: 2026-10-21
   lastRelease: 2026-10-21
   lastPrerelease: 2026-09-14
 popularity:
-  star: 199277
-  watcher: 609
-  fork: 15151
+  star: 199505
+  watcher: 605
+  fork: 15182
   release: 24
-  contributor: 4444
-  pullRequest: 1293
-  issue: 714
+  contributor: 4447
+  pullRequest: 1304
+  issue: 717
 language:
-  Python: 798912
+  Python: 947717
   Dockerfile: 1267
-totalBytes: 800179
+totalBytes: 948984
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
-    mergedPR: 3
-    openPR: 79
+    mergedPR: 7
+    openPR: 77
     closedIssue: 19
-    openIssue: 17
-    commit: 3
+    openIssue: 19
+    commit: 7
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 1
     mergedPR: 14
-    openPR: 206
+    openPR: 205
     closedIssue: 46
-    openIssue: 34
-    commit: 9
+    openIssue: 36
+    commit: 13
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 4
-    mergedPR: 54
-    openPR: 285
-    closedIssue: 70
-    openIssue: 59
-    commit: 59
+    mergedPR: 55
+    openPR: 289
+    closedIssue: 69
+    openIssue: 61
+    commit: 63
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 5
-    mergedPR: 93
-    openPR: 359
+    mergedPR: 97
+    openPR: 360
     closedIssue: 143
-    openIssue: 87
-    commit: 119
+    openIssue: 89
+    commit: 123
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 8
-    mergedPR: 126
-    openPR: 472
+    mergedPR: 130
+    openPR: 476
     closedIssue: 222
-    openIssue: 135
-    commit: 132
+    openIssue: 137
+    commit: 136
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 24
-    mergedPR: 287
-    openPR: 516
-    closedIssue: 384
-    openIssue: 330
-    commit: 409
+    mergedPR: 290
+    openPR: 520
+    closedIssue: 383
+    openIssue: 333
+    commit: 413
 total:
   release: 24
-  mergedPR: 297
-  openPR: 521
+  mergedPR: 301
+  openPR: 527
   closedIssue: 384
-  openIssue: 330
-  commit: 429
+  openIssue: 333
+  commit: 433
 ---
 path: /home/runner/.x-repo/github.com/microsoft/markitdown
-collectedAt: 2026-12-01T17:17:57Z
+collectedAt: 2026-12-02T22:21:52Z
 loc:
   Python:
-    code: 17812
-    comments: 1200
-    blanks: 3788
-    files: 93
+    code: 21161
+    comments: 1277
+    blanks: 4314
+    files: 99
   Html:
     code: 2166
     comments: 0
     blanks: 177
     files: 3
   Toml:
-    code: 271
+    code: 272
     comments: 6
     blanks: 37
     files: 4
@@ -123,14 +123,14 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 1068
-    blanks: 375
+    comments: 1070
+    blanks: 377
     files: 16
 total:
-  code: 20664
-  comments: 2316
-  blanks: 4417
-  files: 122
+  code: 24014
+  comments: 2395
+  blanks: 4945
+  files: 128
 ---
 
 ---
