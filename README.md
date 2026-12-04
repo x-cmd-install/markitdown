@@ -31,27 +31,27 @@ Total: **23,665** lines of code across **110** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.1.9` (2026-10-21)
-- **Last commit**: 2026-12-02
+- **Latest**: `v0.1.10` (2026-12-03)
+- **Last commit**: 2026-12-03
 
 ## Popularity
 
-- **Stars**: 199,505 · **Forks**: 15,182 · **Open issues**: 717 · **Contributors**: 4,447
+- **Stars**: 199,687 · **Forks**: 15,214 · **Open issues**: 716 · **Contributors**: 4,448
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 301 · **Open PRs**: 527 · **Closed issues**: 384 · **Open issues**: 333 · **Commits**: 433
+- **Releases**: 25 · **Merged PRs**: 303 · **Open PRs**: 530 · **Closed issues**: 384 · **Open issues**: 332 · **Commits**: 435
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 7 | 77 | 19 | 19 | 7 |
-| last60d | 2026-10-03 | 1 | 14 | 205 | 46 | 36 | 13 |
-| 90d | 2026-09-03 | 4 | 55 | 289 | 69 | 61 | 63 |
-| last180d | 2026-06-05 | 5 | 97 | 360 | 143 | 89 | 123 |
-| 360d | 2025-12-07 | 8 | 130 | 476 | 222 | 137 | 136 |
-| last720d | 2024-12-12 | 24 | 290 | 520 | 383 | 333 | 413 |
+| 30d | 2026-11-04 | 1 | 9 | 72 | 18 | 17 | 9 |
+| last60d | 2026-10-05 | 2 | 14 | 194 | 43 | 35 | 15 |
+| 90d | 2026-09-05 | 4 | 51 | 292 | 67 | 60 | 65 |
+| last180d | 2026-06-07 | 6 | 98 | 364 | 139 | 88 | 125 |
+| 360d | 2025-12-09 | 9 | 132 | 479 | 222 | 135 | 138 |
+| last720d | 2024-12-14 | 25 | 287 | 523 | 377 | 326 | 411 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for markitdown lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:22:17Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:21:34Z._
