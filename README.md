@@ -36,22 +36,30 @@ Total: **23,665** lines of code across **110** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 199,687 · **Forks**: 15,214 · **Open issues**: 716 · **Contributors**: 4,448
+- **Stars**: 199,841 · **Forks**: 15,229 · **Open issues**: 719 · **Contributors**: 4,449
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 303 · **Open PRs**: 530 · **Closed issues**: 384 · **Open issues**: 332 · **Commits**: 435
+- **Releases**: 25 · **Merged PRs**: 303 · **Open PRs**: 532 · **Closed issues**: 385 · **Open issues**: 334 · **Commits**: 435
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 9 | 72 | 18 | 17 | 9 |
-| last60d | 2026-10-05 | 2 | 14 | 194 | 43 | 35 | 15 |
-| 90d | 2026-09-05 | 4 | 51 | 292 | 67 | 60 | 65 |
-| last180d | 2026-06-07 | 6 | 98 | 364 | 139 | 88 | 125 |
-| 360d | 2025-12-09 | 9 | 132 | 479 | 222 | 135 | 138 |
-| last720d | 2024-12-14 | 25 | 287 | 523 | 377 | 326 | 411 |
+| 30d | 2026-11-05 | 1 | 9 | 74 | 18 | 19 | 9 |
+| last60d | 2026-10-06 | 2 | 14 | 177 | 41 | 35 | 15 |
+| 90d | 2026-09-06 | 4 | 51 | 294 | 67 | 62 | 65 |
+| last180d | 2026-06-08 | 6 | 98 | 365 | 139 | 88 | 125 |
+| 360d | 2025-12-10 | 9 | 131 | 481 | 222 | 137 | 138 |
+| last720d | 2024-12-15 | 25 | 280 | 525 | 374 | 327 | 402 |
+
+## Distribution status
+
+Reported by **4** distros on [repology.org](https://repology.org/project/markitdown). **2** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.1.8` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -62,4 +70,4 @@ Install metadata for markitdown lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:21:34Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:32:02Z._
