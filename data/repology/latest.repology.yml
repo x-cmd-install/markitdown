@@ -2,10 +2,14 @@
   srcname: markitdown
   binnames:
     - markitdown
+    - markitdown-mcp
     - python3-module-markitdown
+    - python3-module-markitdown-mcp
+    - python3-module-markitdown-ocr
+    - python3-module-markitdown-sample-plugin
   visiblename: markitdown
-  version: 0.1.9
-  origversion: 0.1.9-alt1
+  version: 0.1.10
+  origversion: 0.1.10-alt1
   status: newest
   summary: Python tool for converting files and office documents to Markdown
   maintainers:
@@ -18,12 +22,23 @@
   srcname: markitdown-bin
   binname: markitdown-bin
   visiblename: markitdown-bin
-  version: 0.1.9
-  origversion: 0.1.9-1
+  version: 0.1.10
+  origversion: 0.1.10-1
   status: newest
   summary: Utility tool for converting various files to Markdown (uv-based venv, all extras included)
   maintainers:
     - catheadcoffee@aur
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: markitdown
+  visiblename: markitdown
+  version: 0.1.8
+  origversion: null
+  status: outdated
+  summary: Python tool for converting files and office documents to Markdown
+  maintainers:
+    - abdelmalik.najhi@stud.hs-kempten.de
   licenses:
     - MIT
 - repo: nix_unstable
