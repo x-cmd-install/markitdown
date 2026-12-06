@@ -43,8 +43,8 @@
   "body": "## What's Changed\r\n* feat(doc-intel): expose models, features, query fields, and structured output by @chienyuanchang in https://github.com/microsoft/markitdown/pull/1913\r\n* Clarify hosted service requirements in README by @afourney in https://github.com/microsoft/markitdown/pull/2845\r\n* Explicitly set default SpeechRecognition endpoint by @afourney in https://github.com/microsoft/markitdown/pull/2846\r\n* fix: match ExifTool directories case-insensitively on Windows by @Yasser-Ameur in https://github.com/microsoft/markitdown/pull/2837\r\n* Add configurable archive expansion limits by @afourney in https://github.com/microsoft/markitdown/pull/2947\r\n* Add configurable OCR image and PDF rendering limits by @afourney in https://github.com/microsoft/markitdown/pull/2948\r\n* Cleanup and consolidate tests. by @afourney in https://github.com/microsoft/markitdown/pull/2950\r\n* Add configurable resource limits to PDF conversion by @afourney in https://github.com/microsoft/markitdown/pull/2951\r\n* Update the CU dep to >= 1.2.0b3 for YAML frontmatter by @afourney in https://github.com/microsoft/markitdown/pull/2957\r\n\r\n## New Contributors\r\n* @Yasser-Ameur made their first contribution in https://github.com/microsoft/markitdown/pull/2837\r\n\r\n**Full Changelog**: https://github.com/microsoft/markitdown/compare/v0.1.9...v0.1.10",
   "reactions": {
     "url": "https://api.github.com/repos/microsoft/markitdown/releases/467276431/reactions",
-    "total_count": 11,
-    "+1": 3,
+    "total_count": 12,
+    "+1": 4,
     "-1": 0,
     "laugh": 0,
     "hooray": 2,
