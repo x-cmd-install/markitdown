@@ -14,11 +14,11 @@ x install markitdown
 
 ## Code insight
 
-Total: **23,665** lines of code across **110** files in the top 5 languages.
+Total: **23,742** lines of code across **110** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 21,161 | 1,277 | 4,314 | 99 |
+| Python | 21,238 | 1,283 | 4,325 | 99 |
 | Html | 2,166 | 0 | 177 | 3 |
 | Toml | 272 | 6 | 37 | 4 |
 | Dockerfile | 41 | 4 | 16 | 2 |
@@ -32,26 +32,26 @@ Total: **23,665** lines of code across **110** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.1.10` (2026-12-03)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-14
 
 ## Popularity
 
-- **Stars**: 201,382 · **Forks**: 15,418 · **Open issues**: 752 · **Contributors**: 4,460
+- **Stars**: 201,815 · **Forks**: 15,463 · **Open issues**: 752 · **Contributors**: 4,462
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 303 · **Open PRs**: 575 · **Closed issues**: 388 · **Open issues**: 364 · **Commits**: 435
+- **Releases**: 25 · **Merged PRs**: 304 · **Open PRs**: 578 · **Closed issues**: 388 · **Open issues**: 364 · **Commits**: 436
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 6 | 98 | 12 | 45 | 6 |
-| last60d | 2026-10-14 | 2 | 14 | 192 | 39 | 59 | 14 |
-| 90d | 2026-09-14 | 4 | 23 | 312 | 58 | 82 | 31 |
-| last180d | 2026-06-16 | 6 | 94 | 399 | 135 | 108 | 125 |
-| 360d | 2025-12-18 | 9 | 129 | 521 | 223 | 163 | 138 |
-| last720d | 2024-12-23 | 23 | 237 | 568 | 335 | 325 | 248 |
+| 30d | 2026-11-14 | 1 | 7 | 99 | 12 | 45 | 7 |
+| last60d | 2026-10-15 | 2 | 15 | 189 | 37 | 59 | 15 |
+| 90d | 2026-09-15 | 3 | 23 | 309 | 58 | 79 | 32 |
+| last180d | 2026-06-17 | 6 | 95 | 402 | 134 | 108 | 126 |
+| 360d | 2025-12-19 | 9 | 130 | 524 | 222 | 162 | 139 |
+| last720d | 2024-12-24 | 23 | 238 | 571 | 334 | 323 | 249 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for markitdown lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:24:50Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:09:40Z._
