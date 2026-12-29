@@ -36,22 +36,22 @@ Total: **23,742** lines of code across **110** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 204,938 · **Forks**: 15,789 · **Open issues**: 783 · **Contributors**: 4,445
+- **Stars**: 205,192 · **Forks**: 15,828 · **Open issues**: 785 · **Contributors**: 4,454
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 304 · **Open PRs**: 640 · **Closed issues**: 390 · **Open issues**: 393 · **Commits**: 436
+- **Releases**: 25 · **Merged PRs**: 304 · **Open PRs**: 650 · **Closed issues**: 390 · **Open issues**: 395 · **Commits**: 436
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 7 | 131 | 6 | 68 | 1 |
-| last60d | 2026-10-29 | 1 | 10 | 213 | 29 | 82 | 10 |
-| 90d | 2026-09-29 | 2 | 22 | 338 | 56 | 102 | 16 |
-| last180d | 2026-07-01 | 6 | 99 | 458 | 124 | 135 | 126 |
-| 360d | 2026-01-02 | 9 | 136 | 591 | 224 | 188 | 139 |
-| last720d | 2025-01-07 | 23 | 237 | 638 | 315 | 338 | 241 |
+| 30d | 2026-11-29 | 1 | 7 | 140 | 6 | 69 | 1 |
+| last60d | 2026-10-30 | 1 | 10 | 219 | 28 | 84 | 10 |
+| 90d | 2026-09-30 | 2 | 22 | 348 | 55 | 104 | 16 |
+| last180d | 2026-07-02 | 6 | 99 | 468 | 124 | 137 | 126 |
+| 360d | 2026-01-03 | 9 | 136 | 601 | 224 | 190 | 139 |
+| last720d | 2025-01-08 | 23 | 236 | 648 | 315 | 340 | 241 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for markitdown lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:27:28Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:45:34Z._
