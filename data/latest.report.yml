@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.1.10"
   latestRelease: "v0.1.10"
   latestPrerelease: "v0.1.8b2"
-  collectedAt: 2027-01-01T07:56:43Z
+  collectedAt: 2027-01-02T07:22:25Z
 timeline:
   created: 2024-11-13
   lastCommit: 2026-12-14
@@ -15,76 +15,76 @@ timeline:
   lastRelease: 2026-12-03
   lastPrerelease: 2026-09-14
 popularity:
-  star: 205885
+  star: 206072
   watcher: 631
-  fork: 15903
+  fork: 15935
   release: 25
-  contributor: 4433
-  pullRequest: 1483
-  issue: 793
+  contributor: 4394
+  pullRequest: 1492
+  issue: 795
 language:
   Python: 951474
   Dockerfile: 1267
 totalBytes: 952741
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 1
-    mergedPR: 2
-    openPR: 168
+    mergedPR: 1
+    openPR: 174
     closedIssue: 36
-    openIssue: 41
+    openIssue: 43
     commit: 1
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 1
     mergedPR: 10
-    openPR: 242
-    closedIssue: 60
+    openPR: 245
+    closedIssue: 59
     openIssue: 55
     commit: 10
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 2
-    mergedPR: 17
-    openPR: 357
-    closedIssue: 87
-    openIssue: 72
+    mergedPR: 15
+    openPR: 355
+    closedIssue: 86
+    openIssue: 73
     commit: 16
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 6
-    mergedPR: 97
-    openPR: 486
+    mergedPR: 96
+    openPR: 495
     closedIssue: 157
-    openIssue: 110
+    openIssue: 112
     commit: 126
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 9
     mergedPR: 136
-    openPR: 621
-    closedIssue: 259
-    openIssue: 163
+    openPR: 630
+    closedIssue: 258
+    openIssue: 165
     commit: 139
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 23
     mergedPR: 235
-    openPR: 668
+    openPR: 677
     closedIssue: 348
-    openIssue: 313
+    openIssue: 315
     commit: 241
 total:
   release: 25
   mergedPR: 304
-  openPR: 670
+  openPR: 679
   closedIssue: 425
-  openIssue: 368
+  openIssue: 370
   commit: 436
 ---
 path: /home/runner/.x-repo/github.com/microsoft/markitdown
-collectedAt: 2027-01-01T07:56:45Z
+collectedAt: 2027-01-02T07:22:25Z
 loc:
   Python:
     code: 21238
